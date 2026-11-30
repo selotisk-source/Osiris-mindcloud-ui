@@ -30,12 +30,17 @@ for (const file of pages) {
   fs.copyFileSync(source, path.join(output, file));
 }
 
-for (const directory of ["assets", "newsletters", "integrations"]) {
+for (const directory of ["assets", "newsletters"]) {
   const source = path.join(root, directory);
   if (fs.existsSync(source)) {
     fs.cpSync(source, path.join(output, directory), { recursive: true });
   }
 }
+
+const catalogSource = path.join(root, "integrations", "no-signups-toolbox.json");
+if (!fs.existsSync(catalogSource)) throw new Error("Required NoSignups catalog missing: " + catalogSource);
+fs.mkdirSync(path.join(output, "integrations"), { recursive: true });
+fs.copyFileSync(catalogSource, path.join(output, "integrations", "no-signups-toolbox.json"));
 
 const redirects = [
   "/ /planetary.html 200",
