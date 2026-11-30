@@ -17,7 +17,8 @@ const pages = [
   "arbor-christi.html",
   "varna-sofia-cyprus.html",
   "paraskevi.html",
-  "ipo.html"
+  "ipo.html",
+  "no-signups-toolbox.html"
 ];
 
 fs.rmSync(output, { recursive: true, force: true });
@@ -29,7 +30,7 @@ for (const file of pages) {
   fs.copyFileSync(source, path.join(output, file));
 }
 
-for (const directory of ["assets", "newsletters"]) {
+for (const directory of ["assets", "newsletters", "integrations"]) {
   const source = path.join(root, directory);
   if (fs.existsSync(source)) {
     fs.cpSync(source, path.join(output, directory), { recursive: true });
@@ -55,7 +56,8 @@ const redirects = [
   "/paraskevi /paraskevi.html 200",
   "/articles/the-shrine-of-saint-paraskevi /paraskevi.html 200",
   "/osiris /osiris.html 200",
-  "/ipo /ipo.html 200"
+  "/ipo /ipo.html 200",
+  "/tool-library /no-signups-toolbox.html 200"
 ].join("\n") + "\n";
 
 fs.writeFileSync(path.join(output, "_redirects"), redirects, "utf8");
