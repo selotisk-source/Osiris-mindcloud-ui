@@ -93,7 +93,7 @@ MindCore now registers a supervised **Grounded API / GroundedSLAM** adapter in t
 
 ## NoSignups Tool Library
 
-MindCloud includes a curated reference catalog of 30 selected browser tools from [NoSignups](https://nosignups.net/). The machine-readable catalog is `integrations/no-signups-toolbox.json`; it records each tool's URL, source repository, license label, capability mapping and integration status. The selection follows the reviewed 30-tool shortlist; Photopea was removed because it was not present in the source listing and Method Draw was substituted.
+MindCloud includes a curated reference catalog of 30 selected browser tools from [NoSignups](https://nosignups.net/). The searchable MindCloud page is available at `/tool-library` and from the Workspace navigation. The machine-readable catalog is `integrations/no-signups-toolbox.json`; it records each tool's URL, source repository, license label, capability mapping and integration status. The Cloudflare Pages build copies only this catalog JSON into the public output. The selection follows the reviewed 30-tool shortlist; Photopea was removed because it was not present in the source listing and Method Draw was substituted.
 
 **Important lifecycle boundary:** these are external-browser references, not installed software or executable MindCore adapters. All 30 entries are marked `catalogued-not-executable`. No credentials, browser automation, API calls, downloads, self-hosting or external execution are enabled by this catalog. Any future adapter requires its own typed contract, data-flow/security and license review, explicit configuration, tests and approval. Do not send secrets or confidential material to these external services without an approved data-flow review.
 
