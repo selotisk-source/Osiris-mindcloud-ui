@@ -17,7 +17,7 @@ for (const tool of catalog.tools) {
   assert.equal(tool.status, "catalogued-not-executable");
   assert.equal(tool.integration_mode, "external-browser-reference");
 }
+for (const id of ["cyberchef","brouter-web","circuitjs1","kicanvas","python-tutor","cryptpad","subtitle-edit","svg-edit","opencut","method-draw"]) assert.ok(ids.has(id), "missing selected directory entry: " + id);
 assert.ok(!ids.has("photopea"), "Photopea was not in the reviewed NoSignups listing");
-assert.ok(ids.has("method-draw"), "Method Draw is included as a catalogued alternative");
-assert.ok(ids.has("cyberchef") && ids.has("brouter-web") === false);
+assert.ok(ids.has("method-draw"), "Method Draw replaces the earlier mistaken Photopea entry");
 console.log("nosignups-toolbox: verified 30 unique source-linked reference entries and non-executable status");
