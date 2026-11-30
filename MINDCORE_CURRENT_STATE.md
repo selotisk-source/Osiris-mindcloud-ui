@@ -198,3 +198,13 @@ Next operational steps: create/connect the Cloudflare Pages project and Render W
 - Gateway Process remains a separate methodological/narrative comparison, not archaeological evidence for any of the three locations.
 - GitHub readback and source-led review are complete for this initial research pass; no local build, live page rendering, exhaustive literature review or object identification from the user's personal photographs has been performed.
 - Next actions: match the user's photos/recollections to exact museum records; retrieve excavation plans/full publications; record page/figure/inventory locators; only then build cross-site chronology and comparative map.
+
+
+## NoSignups Tool Library — 2026-12-01
+
+- Added `integrations/no-signups-toolbox.json` with the 30 selected entries from the reviewed NoSignups directory shortlist, including direct tool URLs, source repositories, license labels, capability mappings and an explicit `catalogued-not-executable` status.
+- The earlier shortlist incorrectly included Photopea, which was not present in the reviewed NoSignups listing. Replaced that entry with Method Draw, which is listed in the source directory.
+- Added `scripts/verify-nosignups-toolbox.js` and placed it at the start of the standard `npm run verify` sequence.
+- This is a reference-catalog integration only. No third-party tool was installed, self-hosted, invoked, connected by API/MCP, or granted access to MindCloud data. No new executable adapter or production deployment is claimed.
+- GitHub branch: `feat/nosignups-tool-registry`. Local Node tests and CI have not yet been run in this session.
+- Next: review the catalog UI exposure, run `npm run verify`, inspect CI, then separately scope and test any adapters that have supported APIs or self-hosting paths.
