@@ -211,3 +211,10 @@ Next operational steps: create/connect the Cloudflare Pages project and Render W
 - Next: review the catalog UI exposure, run `npm run verify`, inspect CI, then separately scope and test any adapters that have supported APIs or self-hosting paths.
 
 - During PR verification, the new NoSignups-specific check passed, but the full suite exposed an existing `The Joint` regression: an exact wording match caused the merger to skip checking for a second contradictory claim on the same subject. `mindcore/the-joint.js` was corrected so shared wording and unresolved contradiction detection both run; the contradiction remains unresolved and requires review. This fix is covered by the existing `scripts/verify-the-joint.js` assertions. The updated full suite must be rerun before considering the branch ready.
+
+## NoSignups integration verification follow-up — 2026-12-01
+
+- On code head `a91f860e9d25025cdaceeae524bc1376e6a0db03`, GitHub Actions `MindCloud Runtime Verification` run #661 completed successfully. Its `npm run verify` sequence passed, including `verify-nosignups-toolbox.js`, which also executed `scripts/build-pages.js` and checked that the generated Pages output contains the Tool Library page and the public catalog JSON.
+- `verify-the-joint.js` passed after the contradiction-detection correction.
+- Separate `Brave extension runtime test` run #158 and `RuFlo MCP smoke test` run #525 also completed successfully.
+- Repository change is ready for merge. No production deployment has been performed; deployment/host activation remains a separate operation.
