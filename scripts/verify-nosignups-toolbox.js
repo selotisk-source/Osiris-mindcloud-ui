@@ -2,6 +2,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const { spawnSync } = require("node:child_process");
 const root = path.join(__dirname, "..");
 const catalog = JSON.parse(fs.readFileSync(path.join(root, "integrations", "no-signups-toolbox.json"), "utf8"));
 assert.equal(catalog.schema_version, "1.0");
@@ -34,4 +35,10 @@ assert.match(workspace, /href="\/tool-library"/);
 assert.match(build, /"no-signups-toolbox\.html"/);
 assert.match(build, /no-signups-toolbox\.json/);
 assert.match(build, /\/tool-library \/no-signups-toolbox\.html 200/);
+const pagesBuild = spawnSync(process.execPath, [path.join(root, "scripts", "build-pages.js")], {cwd:root, encoding:"utf8"});
+assert.equal(pagesBuild.status, 0, pagesBuild.stderr || pagesBuild.stdout || "Cloudflare Pages build must succeed");
+assert.ok(fs.existsSync(path.join(root, "dist", "no-signups-toolbox.html")));
+const builtCatalogPath = path.join(root, "dist", "integrations", "no-signups-toolbox.json");
+assert.ok(fs.existsSync(builtCatalogPath), "Pages output must include the public NoSignups catalog");
+assert.equal(JSON.parse(fs.readFileSync(builtCatalogPath, "utf8")).tools.length, 30);
 console.log("nosignups-toolbox: verified 30 unique references, safety status, frontend route, workspace navigation and Pages build wiring");
