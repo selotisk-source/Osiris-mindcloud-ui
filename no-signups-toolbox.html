@@ -52,12 +52,13 @@ h2{font-size:16px;margin:0 0 5px}
  const grid=document.getElementById("grid"),search=document.getElementById("search"),category=document.getElementById("category"),count=document.getElementById("count");
  let entries=[];
  const esc=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+ const safeHref=value=>{try{const u=new URL(value);return u.protocol==="https:"?esc(u.href):"#";}catch{return "#";}};
  function render(){
   const q=search.value.trim().toLowerCase(),cat=category.value;
   const filtered=entries.filter(item=>(!cat||item.capability===cat)&&(!q||[item.name,item.description,item.capability,item.id].join(" ").toLowerCase().includes(q)));
   count.textContent=filtered.length+" av "+entries.length+" verktyg";
   if(!filtered.length){grid.innerHTML='<div class="empty">Inga verktyg matchar sökningen.</div>';return;}
-  grid.innerHTML=filtered.map(item=>'<article><div class="cardtop"><div><h2>'+esc(item.name)+'</h2><div class="meta">'+esc(item.id)+'</div></div><span class="kind">'+esc(item.capability)+'</span></div><p class="desc">'+esc(item.description)+'</p><div class="meta">Licens: '+esc(item.license)+'</div><div class="links"><a href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">Öppna verktyg ↗</a><a href="'+esc(item.repository)+'" target="_blank" rel="noopener noreferrer">Källkod ↗</a></div><div class="status">CATALOGUED · NOT EXECUTABLE IN MINDCORE</div></article>').join("");
+  grid.innerHTML=filtered.map(item=>'<article><div class="cardtop"><div><h2>'+esc(item.name)+'</h2><div class="meta">'+esc(item.id)+'</div></div><span class="kind">'+esc(item.capability)+'</span></div><p class="desc">'+esc(item.description)+'</p><div class="meta">Licens: '+esc(item.license)+'</div><div class="links"><a href="'+safeHref(item.url)+'" target="_blank" rel="noopener noreferrer">Öppna verktyg ↗</a><a href="'+safeHref(item.repository)+'" target="_blank" rel="noopener noreferrer">Källkod ↗</a></div><div class="status">CATALOGUED · NOT EXECUTABLE IN MINDCORE</div></article>').join("");
  }
  try{
   const response=await fetch("/integrations/no-signups-toolbox.json",{headers:{accept:"application/json"}});
