@@ -198,3 +198,23 @@ Next operational steps: create/connect the Cloudflare Pages project and Render W
 - Gateway Process remains a separate methodological/narrative comparison, not archaeological evidence for any of the three locations.
 - GitHub readback and source-led review are complete for this initial research pass; no local build, live page rendering, exhaustive literature review or object identification from the user's personal photographs has been performed.
 - Next actions: match the user's photos/recollections to exact museum records; retrieve excavation plans/full publications; record page/figure/inventory locators; only then build cross-site chronology and comparative map.
+
+
+## NoSignups Tool Library — 2026-12-01
+
+- Added `integrations/no-signups-toolbox.json` with the 30 selected entries from the reviewed NoSignups directory shortlist, including direct tool URLs, source repositories, license labels, capability mappings and an explicit `catalogued-not-executable` status.
+- The earlier shortlist incorrectly included Photopea, which was not present in the reviewed NoSignups listing. Replaced that entry with Method Draw, which is listed in the source directory.
+- Added `no-signups-toolbox.html`, exposed `/tool-library` and `/integrations/no-signups-toolbox.json` through the actual frontend static-file map, linked Tool Library from Workspace navigation, and added the page/catalog to the Cloudflare Pages build and redirect list. The static build copies only the public catalog JSON, not the entire integrations directory.
+- Added `scripts/verify-nosignups-toolbox.js` and placed it at the start of the standard `npm run verify` sequence.
+- This is a reference-catalog integration only. No third-party tool was installed, self-hosted, invoked, connected by API/MCP, or granted access to MindCloud data. No new executable adapter or production deployment is claimed.
+- GitHub branch: `feat/nosignups-tool-registry`. Local Node tests and CI have not yet been run in this session.
+- Next: review the catalog UI exposure, run `npm run verify`, inspect CI, then separately scope and test any adapters that have supported APIs or self-hosting paths.
+
+- During PR verification, the new NoSignups-specific check passed, but the full suite exposed an existing `The Joint` regression: an exact wording match caused the merger to skip checking for a second contradictory claim on the same subject. `mindcore/the-joint.js` was corrected so shared wording and unresolved contradiction detection both run; the contradiction remains unresolved and requires review. This fix is covered by the existing `scripts/verify-the-joint.js` assertions. The updated full suite must be rerun before considering the branch ready.
+
+## NoSignups integration verification follow-up — 2026-12-01
+
+- On code head `a91f860e9d25025cdaceeae524bc1376e6a0db03`, GitHub Actions `MindCloud Runtime Verification` run #661 completed successfully. Its `npm run verify` sequence passed, including `verify-nosignups-toolbox.js`, which also executed `scripts/build-pages.js` and checked that the generated Pages output contains the Tool Library page and the public catalog JSON.
+- `verify-the-joint.js` passed after the contradiction-detection correction.
+- Separate `Brave extension runtime test` run #158 and `RuFlo MCP smoke test` run #525 also completed successfully.
+- Repository change is ready for merge. No production deployment has been performed; deployment/host activation remains a separate operation.

@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0",
+  "name": "MindCloud NoSignups Tool Library",
+  "source": {
+    "name": "NoSignups",
+    "url": "https://nosignups.net/",
+    "repository": "https://github.com/BraveOPotato/NoSignups",
+    "retrieved_at": "2026-12-01",
+    "source_license": "GPL-3.0",
+    "note": "30 selected entries from the reviewed directory; links point to independently operated third-party tools. This registry does not install, host, execute, or authenticate to them."
+  },
+  "policy": {
+    "integration_type": "external-reference-catalog",
+    "default_status": "catalogued-not-executable",
+    "execution": "No tool becomes an executable MindCore adapter solely by appearing in this catalog.",
+    "approval": "Future API, MCP, browser automation, local runtime, or self-hosted integration requires a separate typed adapter, security and license review, explicit configuration, and tests.",
+    "data_handling": "Do not send secrets, credentials, personal data, or confidential project files to external tools without an approved data-flow review."
+  },
+  "count": 30,
+  "tools": [
+    {
+      "id": "hoppscotch",
+      "name": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "repository": "https://github.com/hoppscotch/hoppscotch",
+      "license": "MIT",
+      "capability": "ApiTesting",
+      "description": "Manual API exploration and contract debugging.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "vscode-web",
+      "name": "Visual Studio Code for the Web",
+      "url": "https://vscode.dev/",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "capability": "CodeEditing",
+      "description": "Browser code editing and repository inspection; changes require review and CI.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "webllm",
+      "name": "WebLLM",
+      "url": "https://webllm.mlc.ai/",
+      "repository": "https://github.com/mlc-ai/web-llm",
+      "license": "Apache-2.0",
+      "capability": "LocalInference",
+      "description": "Browser-based local model inference candidate; hardware compatibility requires testing.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "url": "https://logseq.com/",
+      "repository": "https://github.com/logseq/logseq",
+      "license": "AGPL-3.0",
+      "capability": "KnowledgeManagement",
+      "description": "Linked project notes and knowledge graphs; evaluate sync and data boundaries.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "grist",
+      "name": "Grist",
+      "url": "https://docs.getgrist.com/",
+      "repository": "https://github.com/gristlabs/grist-core",
+      "license": "Apache-2.0",
+      "capability": "StructuredData",
+      "description": "Relational spreadsheet for human-managed project and research datasets.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "drawdb",
+      "name": "drawDB",
+      "url": "https://www.drawdb.app/",
+      "repository": "https://github.com/drawdb-io/drawdb",
+      "license": "AGPL-3.0",
+      "capability": "DataModeling",
+      "description": "Database schema design and SQL drafting; human review before migrations.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "drawio",
+      "name": "draw.io",
+      "url": "https://www.drawio.com/",
+      "repository": "https://github.com/jgraph/drawio",
+      "license": "Apache-2.0",
+      "capability": "Diagramming",
+      "description": "Flowcharts, architecture diagrams, UML and network diagrams.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "godot-web",
+      "name": "Godot Web",
+      "url": "https://editor.godotengine.org/releases/latest/",
+      "repository": "https://github.com/godotengine/godot",
+      "license": "MIT",
+      "capability": "SimulationAndPrototyping",
+      "description": "Browser-based game engine for interactive prototypes and simulations.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "it-tools",
+      "name": "IT-Tools",
+      "url": "https://it-tools.tech/",
+      "repository": "https://github.com/CorentinTh/it-tools",
+      "license": "GPL-3.0",
+      "capability": "DeveloperUtilities",
+      "description": "Collection of small developer utilities; inspect functions before sensitive use.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "algorithm-visualizer",
+      "name": "Algorithm Visualizer",
+      "url": "https://algorithm-visualizer.org/",
+      "repository": "https://github.com/algorithm-visualizer/algorithm-visualizer",
+      "license": "MIT",
+      "capability": "AlgorithmEducation",
+      "description": "Visualize algorithms for analysis and training.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "cyberchef",
+      "name": "CyberChef",
+      "url": "https://gchq.github.io/CyberChef/",
+      "repository": "https://github.com/gchq/CyberChef",
+      "license": "Apache-2.0",
+      "capability": "DataTransformation",
+      "description": "Encoding, decoding, hashing and data transformation workbench.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "brouter-web",
+      "name": "BRouter-web",
+      "url": "https://brouter.de/brouter-web/",
+      "repository": "https://github.com/nrenner/brouter-web",
+      "license": "MIT",
+      "capability": "Routing",
+      "description": "OpenStreetMap-based route planning and export.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "circuitjs1",
+      "name": "CircuitJS1",
+      "url": "https://www.falstad.com/circuit/",
+      "repository": "https://github.com/pfalstad/circuitjs1",
+      "license": "GPL-2.0",
+      "capability": "ElectronicsSimulation",
+      "description": "Browser-based electronic circuit simulator.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "kicanvas",
+      "name": "KiCanvas",
+      "url": "https://kicanvas.org/",
+      "repository": "https://github.com/theacodes/kicanvas",
+      "license": "MIT",
+      "capability": "ElectronicsDesign",
+      "description": "Interactive viewer for KiCad schematics and PCB boards.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "python-tutor",
+      "name": "Python Tutor",
+      "url": "https://pythontutor.com/",
+      "repository": "https://github.com/pathrise-eng/pathrise-python-tutor",
+      "license": "GPL-3.0",
+      "capability": "CodeLearning",
+      "description": "Step-by-step visualization of Python code execution.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "privacy-sexy",
+      "name": "privacy.sexy",
+      "url": "https://privacy.sexy/",
+      "repository": "https://github.com/undergroundwires/privacy.sexy",
+      "license": "GPL-3.0",
+      "capability": "PrivacyHardening",
+      "description": "Generates operating-system privacy scripts; inspect every script before execution.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "cryptpad",
+      "name": "CryptPad",
+      "url": "https://cryptpad.fr/",
+      "repository": "https://github.com/cryptpad/cryptpad",
+      "license": "AGPL-3.0",
+      "capability": "Collaboration",
+      "description": "End-to-end encrypted collaborative documents; hosting/account requirements vary.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "stackedit",
+      "name": "StackEdit",
+      "url": "https://stackedit.io/",
+      "repository": "https://github.com/benweet/stackedit",
+      "license": "Apache-2.0",
+      "capability": "EditorialWriting",
+      "description": "Markdown authoring and preview for article drafts.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "dillinger",
+      "name": "Dillinger",
+      "url": "https://dillinger.io/",
+      "repository": "https://github.com/joemccann/dillinger",
+      "license": "MIT",
+      "capability": "EditorialWriting",
+      "description": "Markdown editor with live preview and export.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "readest",
+      "name": "Readest",
+      "url": "https://web.readest.com/",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "capability": "ResearchReading",
+      "description": "EPUB and PDF reading for research material.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "bentopdf",
+      "name": "BentoPDF",
+      "url": "https://www.bentopdf.com/",
+      "repository": "https://github.com/alam00000/bentopdf",
+      "license": "AGPL-3.0",
+      "capability": "DocumentProcessing",
+      "description": "Client-side PDF operations; review data handling before sensitive use.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "subtitle-edit",
+      "name": "Subtitle Edit Online",
+      "url": "https://www.nikse.dk/subtitleedit/online",
+      "repository": "https://github.com/SubtitleEdit/subtitleedit",
+      "license": "MIT",
+      "capability": "MediaTranscription",
+      "description": "Subtitle editing for interview and video material.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "repository": "https://github.com/excalidraw/excalidraw",
+      "license": "MIT",
+      "capability": "Visualization",
+      "description": "Hand-drawn diagrams and whiteboards for MindCloud architecture and editorial planning.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "url": "https://editor.graphite.rs/",
+      "repository": "https://github.com/GraphiteEditor/Graphite",
+      "license": "Apache-2.0",
+      "capability": "Design",
+      "description": "Vector and procedural graphics for visual assets.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "method-draw",
+      "name": "Method Draw",
+      "url": "https://editor.method.ac/",
+      "repository": "https://github.com/methodofaction/Method-Draw",
+      "license": "MIT",
+      "capability": "VectorEditing",
+      "description": "Simple SVG editing for logos, symbols and diagrams; replaces Photopea, which was not in the source listing.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "svg-edit",
+      "name": "SVG-Edit",
+      "url": "https://svgedit.netlify.app/index.html",
+      "repository": "https://github.com/SVG-Edit/svgedit",
+      "license": "MIT",
+      "capability": "VectorEditing",
+      "description": "Browser-based SVG vector editing.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "opencut",
+      "name": "OpenCut",
+      "url": "https://opencut.app/",
+      "repository": "https://github.com/OpenCut-app/OpenCut",
+      "license": "MIT",
+      "capability": "VideoEditing",
+      "description": "Open-source browser video editor.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "screenshot-studio",
+      "name": "Screenshot Studio",
+      "url": "https://www.screenshot-studio.com/",
+      "repository": "https://github.com/KartikLabhshetwar/screenshot-studio",
+      "license": "Apache-2.0",
+      "capability": "VisualDocumentation",
+      "description": "Screenshots, mockups and device frames for product documentation.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "jspaint",
+      "name": "JSPaint",
+      "url": "https://jspaint.app/",
+      "repository": "https://github.com/1j01/jspaint",
+      "license": "MIT",
+      "capability": "ImageEditing",
+      "description": "Lightweight browser drawing and bitmap editing.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    },
+    {
+      "id": "chili3d",
+      "name": "Chili3D",
+      "url": "https://chili3d.com/",
+      "repository": "https://github.com/xiangechen/chili3d",
+      "license": "AGPL-3.0",
+      "capability": "Cad3D",
+      "description": "Browser-based 3D CAD modeling.",
+      "status": "catalogued-not-executable",
+      "integration_mode": "external-browser-reference"
+    }
+  ]
+}

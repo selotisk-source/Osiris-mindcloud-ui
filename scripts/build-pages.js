@@ -17,7 +17,8 @@ const pages = [
   "arbor-christi.html",
   "varna-sofia-cyprus.html",
   "paraskevi.html",
-  "ipo.html"
+  "ipo.html",
+  "no-signups-toolbox.html"
 ];
 
 fs.rmSync(output, { recursive: true, force: true });
@@ -35,6 +36,11 @@ for (const directory of ["assets", "newsletters"]) {
     fs.cpSync(source, path.join(output, directory), { recursive: true });
   }
 }
+
+const catalogSource = path.join(root, "integrations", "no-signups-toolbox.json");
+if (!fs.existsSync(catalogSource)) throw new Error("Required NoSignups catalog missing: " + catalogSource);
+fs.mkdirSync(path.join(output, "integrations"), { recursive: true });
+fs.copyFileSync(catalogSource, path.join(output, "integrations", "no-signups-toolbox.json"));
 
 const redirects = [
   "/ /planetary.html 200",
@@ -55,7 +61,8 @@ const redirects = [
   "/paraskevi /paraskevi.html 200",
   "/articles/the-shrine-of-saint-paraskevi /paraskevi.html 200",
   "/osiris /osiris.html 200",
-  "/ipo /ipo.html 200"
+  "/ipo /ipo.html 200",
+  "/tool-library /no-signups-toolbox.html 200"
 ].join("\n") + "\n";
 
 fs.writeFileSync(path.join(output, "_redirects"), redirects, "utf8");
