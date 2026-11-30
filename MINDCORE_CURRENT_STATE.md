@@ -218,3 +218,11 @@ Next operational steps: create/connect the Cloudflare Pages project and Render W
 - `verify-the-joint.js` passed after the contradiction-detection correction.
 - Separate `Brave extension runtime test` run #158 and `RuFlo MCP smoke test` run #525 also completed successfully.
 - Repository change is ready for merge. No production deployment has been performed; deployment/host activation remains a separate operation.
+
+## NoSignups Tool Library — merged to main — 2026-12-01
+
+- PR #155 was merged to `main` with squash commit `4ab008afde63d96dbfbac665793422a77c19ab43`.
+- Post-merge GitHub readback confirms the 30-entry catalog, unique tool IDs, Tool Library page, frontend page/catalog routes and Workspace navigation are present on `main`.
+- Pre-merge CI on the final code head passed: MindCloud Runtime Verification #661 (including the NoSignups-specific check and actual Cloudflare Pages build), Brave extension runtime test #158, and RuFlo MCP smoke test #525.
+- The 30 tools remain external-browser references marked `catalogued-not-executable`; no third-party tool was installed, invoked, or given MindCloud data access.
+- Production deployment has not been performed. The `/tool-library` route is integrated in the repository/frontend source and Cloudflare Pages build configuration; it becomes live only after the configured host is deployed.
