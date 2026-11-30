@@ -204,6 +204,7 @@ Next operational steps: create/connect the Cloudflare Pages project and Render W
 
 - Added `integrations/no-signups-toolbox.json` with the 30 selected entries from the reviewed NoSignups directory shortlist, including direct tool URLs, source repositories, license labels, capability mappings and an explicit `catalogued-not-executable` status.
 - The earlier shortlist incorrectly included Photopea, which was not present in the reviewed NoSignups listing. Replaced that entry with Method Draw, which is listed in the source directory.
+- Added `no-signups-toolbox.html`, exposed `/tool-library` and `/integrations/no-signups-toolbox.json` through the actual frontend static-file map, linked Tool Library from Workspace navigation, and added the page/catalog to the Cloudflare Pages build and redirect list. The static build copies only the public catalog JSON, not the entire integrations directory.
 - Added `scripts/verify-nosignups-toolbox.js` and placed it at the start of the standard `npm run verify` sequence.
 - This is a reference-catalog integration only. No third-party tool was installed, self-hosted, invoked, connected by API/MCP, or granted access to MindCloud data. No new executable adapter or production deployment is claimed.
 - GitHub branch: `feat/nosignups-tool-registry`. Local Node tests and CI have not yet been run in this session.
