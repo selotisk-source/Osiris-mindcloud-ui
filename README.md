@@ -89,3 +89,14 @@ MindCore now registers a supervised **Grounded API / GroundedSLAM** adapter in t
 - **Subdomain discovery** uses passive Certificate Transparency via crt.sh and Cloudflare DNS-over-HTTPS; no paid scanning or active probing is performed. Set the server-side `MINDCLOUD_AUTHORIZED_DOMAINS` comma-separated allowlist before execution; client-supplied approval is not trusted.
 - **Cookie inspection** is local to the browser extension, user-initiated, scoped to the active tab, metadata-only, and never transmits cookie values.
 - Google Street View imagery, Shodan features requiring paid credits/plans, and the hosted OpenSanctions screening API remain parked pending a cost/licensing review. OpenSanctions bulk data is only a candidate for non-commercial use under its stated license; do not assume it is cleared for commercial use.
+
+
+## NoSignups Tool Library
+
+MindCloud includes a curated reference catalog of 30 selected browser tools from [NoSignups](https://nosignups.net/). The machine-readable catalog is `integrations/no-signups-toolbox.json`; it records each tool's URL, source repository, license label, capability mapping and integration status. The selection follows the reviewed 30-tool shortlist; Photopea was removed because it was not present in the source listing and Method Draw was substituted.
+
+**Important lifecycle boundary:** these are external-browser references, not installed software or executable MindCore adapters. All 30 entries are marked `catalogued-not-executable`. No credentials, browser automation, API calls, downloads, self-hosting or external execution are enabled by this catalog. Any future adapter requires its own typed contract, data-flow/security and license review, explicit configuration, tests and approval. Do not send secrets or confidential material to these external services without an approved data-flow review.
+
+- Catalog: `integrations/no-signups-toolbox.json`
+- Regression check: `scripts/verify-nosignups-toolbox.js`
+- Source directory: https://nosignups.net/
