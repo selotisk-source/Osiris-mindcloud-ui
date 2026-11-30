@@ -209,3 +209,5 @@ Next operational steps: create/connect the Cloudflare Pages project and Render W
 - This is a reference-catalog integration only. No third-party tool was installed, self-hosted, invoked, connected by API/MCP, or granted access to MindCloud data. No new executable adapter or production deployment is claimed.
 - GitHub branch: `feat/nosignups-tool-registry`. Local Node tests and CI have not yet been run in this session.
 - Next: review the catalog UI exposure, run `npm run verify`, inspect CI, then separately scope and test any adapters that have supported APIs or self-hosting paths.
+
+- During PR verification, the new NoSignups-specific check passed, but the full suite exposed an existing `The Joint` regression: an exact wording match caused the merger to skip checking for a second contradictory claim on the same subject. `mindcore/the-joint.js` was corrected so shared wording and unresolved contradiction detection both run; the contradiction remains unresolved and requires review. This fix is covered by the existing `scripts/verify-the-joint.js` assertions. The updated full suite must be rerun before considering the branch ready.
